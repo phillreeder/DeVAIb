@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DevAIb theme",
+  "type": "object",
+  "required": ["id", "name", "mode", "category", "values"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "mode": { "enum": ["dark", "light"] },
+    "category": { "type": "string", "minLength": 1 },
+    "order": { "type": "integer", "minimum": 0 },
+    "values": {
+      "type": "object",
+      "required": [
+        "primary", "secondary", "muted", "accent", "questionHeader",
+        "pageBackground", "panelBackground", "surfaceBackground", "elevatedBackground",
+        "controlBackground", "inputBackground", "activeBackground", "canvasBackground"
+      ],
+      "additionalProperties": { "$ref": "#/$defs/colour" }
+    },
+    "actions": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/colour" }
+    }
+  },
+  "$defs": {
+    "colour": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    }
+  },
+  "additionalProperties": false
+}

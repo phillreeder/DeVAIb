@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DevAIb site instrumentation",
+  "type": "object",
+  "required": ["id", "name", "values", "swatches"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "extends": { "type": "string", "minLength": 1 },
+    "match": {
+      "type": "object",
+      "properties": {
+        "fallback": { "type": "boolean" },
+        "hostname": { "type": "string", "minLength": 1 },
+        "pathIncludes": { "type": "string", "minLength": 1 },
+        "pathPrefix": { "type": "string", "minLength": 1 },
+        "bodyClass": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "values": {
+      "type": "object",
+      "additionalProperties": {
+        "oneOf": [
+          { "$ref": "#/$defs/colour" },
+          {
+            "type": "object",
+            "required": ["cssVariable", "fallback"],
+            "properties": {
+              "cssVariable": { "type": "string", "pattern": "^--.+" },
+              "fallback": { "$ref": "#/$defs/colour" }
+            },
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "swatches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["group", "meaning", "key", "name", "property", "selector"],
+        "properties": {
+          "group": { "type": "string", "minLength": 1 },
+          "meaning": { "type": "string", "minLength": 1 },
+          "key": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "detail": { "type": "string" },
+          "property": {
+            "enum": ["color", "background", "background-color", "border-color", "outline-color", "fill", "stroke"]
+          },
+          "selector": { "type": "string", "minLength": 1 }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "$defs": {
+    "colour": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    }
+  },
+  "additionalProperties": false
+}
