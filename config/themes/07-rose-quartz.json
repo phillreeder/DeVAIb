@@ -1,0 +1,22 @@
+{
+  "id": "rose-quartz",
+  "name": "Rose quartz",
+  "mode": "dark",
+  "category": "pastel",
+  "order": 7,
+  "values": {
+    "primary": "#fff5f7",
+    "secondary": "#e3cbd1",
+    "muted": "#ad9098",
+    "accent": "#ff8fa8",
+    "questionHeader": "#ffe2e9",
+    "pageBackground": "#140c10",
+    "panelBackground": "#1d1217",
+    "surfaceBackground": "#281920",
+    "elevatedBackground": "#35222b",
+    "controlBackground": "#2c1b23",
+    "inputBackground": "#170d12",
+    "activeBackground": "#4b2633",
+    "canvasBackground": "#160c11"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "violet-focus",
+  "name": "Violet focus",
+  "mode": "dark",
+  "category": "balanced",
+  "order": 5,
+  "values": {
+    "primary": "#f4efff",
+    "secondary": "#d1c6e4",
+    "muted": "#9b8fab",
+    "accent": "#b390ff",
+    "questionHeader": "#e8dcff",
+    "pageBackground": "#100b17",
+    "panelBackground": "#171020",
+    "surfaceBackground": "#21172c",
+    "elevatedBackground": "#2d203b",
+    "controlBackground": "#251a33",
+    "inputBackground": "#130d1b",
+    "activeBackground": "#3b2855",
+    "canvasBackground": "#120c1a"
+  }
+}

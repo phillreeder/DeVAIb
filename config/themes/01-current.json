@@ -1,0 +1,22 @@
+{
+  "id": "current",
+  "name": "Current",
+  "mode": "dark",
+  "category": "balanced",
+  "order": 1,
+  "values": {
+    "primary": "#eef4fb",
+    "secondary": "#c0cad7",
+    "muted": "#8795a6",
+    "accent": "#65d4c4",
+    "questionHeader": "#eef4fb",
+    "pageBackground": "#090d12",
+    "panelBackground": "#0d1219",
+    "surfaceBackground": "#121923",
+    "elevatedBackground": "#17202b",
+    "controlBackground": "#121923",
+    "inputBackground": "#0c1118",
+    "activeBackground": "#15302f",
+    "canvasBackground": "#0c1118"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "arctic-blue",
+  "name": "Arctic blue",
+  "mode": "dark",
+  "category": "balanced",
+  "order": 2,
+  "values": {
+    "primary": "#f3f8ff",
+    "secondary": "#cad9eb",
+    "muted": "#91a7bf",
+    "accent": "#71aaff",
+    "questionHeader": "#e3efff",
+    "pageBackground": "#08101b",
+    "panelBackground": "#0d1724",
+    "surfaceBackground": "#132033",
+    "elevatedBackground": "#192b42",
+    "controlBackground": "#16243a",
+    "inputBackground": "#0b1522",
+    "activeBackground": "#193759",
+    "canvasBackground": "#091522"
+  }
+}

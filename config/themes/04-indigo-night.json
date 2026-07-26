@@ -1,0 +1,22 @@
+{
+  "id": "indigo-night",
+  "name": "Indigo night",
+  "mode": "dark",
+  "category": "balanced",
+  "order": 4,
+  "values": {
+    "primary": "#f2f3ff",
+    "secondary": "#c8cae9",
+    "muted": "#8f93bd",
+    "accent": "#8794ff",
+    "questionHeader": "#e5e7ff",
+    "pageBackground": "#0a0c19",
+    "panelBackground": "#101326",
+    "surfaceBackground": "#171b32",
+    "elevatedBackground": "#202644",
+    "controlBackground": "#191e38",
+    "inputBackground": "#0d1020",
+    "activeBackground": "#2a3265",
+    "canvasBackground": "#0c1020"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "copper-ember",
+  "name": "Copper ember",
+  "mode": "dark",
+  "category": "stark",
+  "order": 9,
+  "values": {
+    "primary": "#fff5eb",
+    "secondary": "#e5d0bd",
+    "muted": "#ad9580",
+    "accent": "#f0a35f",
+    "questionHeader": "#ffe7cf",
+    "pageBackground": "#140e09",
+    "panelBackground": "#1e150e",
+    "surfaceBackground": "#291c12",
+    "elevatedBackground": "#38271a",
+    "controlBackground": "#2f2015",
+    "inputBackground": "#170f0a",
+    "activeBackground": "#4c321d",
+    "canvasBackground": "#160e09"
+  }
+}

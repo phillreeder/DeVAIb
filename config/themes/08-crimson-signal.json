@@ -1,0 +1,22 @@
+{
+  "id": "crimson-signal",
+  "name": "Crimson signal",
+  "mode": "dark",
+  "category": "stark",
+  "order": 8,
+  "values": {
+    "primary": "#fff2f2",
+    "secondary": "#e4c7c8",
+    "muted": "#ab8b8d",
+    "accent": "#ff6f7d",
+    "questionHeader": "#ffdcdf",
+    "pageBackground": "#15090b",
+    "panelBackground": "#210e12",
+    "surfaceBackground": "#2c1419",
+    "elevatedBackground": "#3a1b21",
+    "controlBackground": "#31171c",
+    "inputBackground": "#190b0e",
+    "activeBackground": "#55242d",
+    "canvasBackground": "#170a0c"
+  }
+}

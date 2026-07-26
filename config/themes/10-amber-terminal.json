@@ -1,0 +1,22 @@
+{
+  "id": "amber-terminal",
+  "name": "Amber terminal",
+  "mode": "dark",
+  "category": "stark",
+  "order": 10,
+  "values": {
+    "primary": "#fff8df",
+    "secondary": "#e0d2a6",
+    "muted": "#a99a6c",
+    "accent": "#f6c75f",
+    "questionHeader": "#ffedb6",
+    "pageBackground": "#121008",
+    "panelBackground": "#1b180c",
+    "surfaceBackground": "#252111",
+    "elevatedBackground": "#332d17",
+    "controlBackground": "#2b2613",
+    "inputBackground": "#151208",
+    "activeBackground": "#4c3f16",
+    "canvasBackground": "#141107"
+  }
+}

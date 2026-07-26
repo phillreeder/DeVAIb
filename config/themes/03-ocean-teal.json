@@ -1,0 +1,22 @@
+{
+  "id": "ocean-teal",
+  "name": "Ocean teal",
+  "mode": "dark",
+  "category": "balanced",
+  "order": 3,
+  "values": {
+    "primary": "#edfffc",
+    "secondary": "#c2ded9",
+    "muted": "#86a7a2",
+    "accent": "#55dbc5",
+    "questionHeader": "#d9fff8",
+    "pageBackground": "#071310",
+    "panelBackground": "#0b1b18",
+    "surfaceBackground": "#102522",
+    "elevatedBackground": "#17322e",
+    "controlBackground": "#122a27",
+    "inputBackground": "#091815",
+    "activeBackground": "#16453e",
+    "canvasBackground": "#081713"
+  }
+}

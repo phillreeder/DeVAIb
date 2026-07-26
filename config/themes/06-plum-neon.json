@@ -1,0 +1,22 @@
+{
+  "id": "plum-neon",
+  "name": "Plum neon",
+  "mode": "dark",
+  "category": "stark",
+  "order": 6,
+  "values": {
+    "primary": "#fff1fb",
+    "secondary": "#e3c7da",
+    "muted": "#ad8ca2",
+    "accent": "#ff7edb",
+    "questionHeader": "#ffdff5",
+    "pageBackground": "#150812",
+    "panelBackground": "#200d1b",
+    "surfaceBackground": "#2b1325",
+    "elevatedBackground": "#3a1a32",
+    "controlBackground": "#30152a",
+    "inputBackground": "#190a16",
+    "activeBackground": "#542044",
+    "canvasBackground": "#180914"
+  }
+}
