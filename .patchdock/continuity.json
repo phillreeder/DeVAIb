@@ -2,13 +2,13 @@
   "createdAt": "2026-07-26T15:36:05.339Z",
   "current": {
     "canonicalHashMode": "bundle-included-content-hashes-v1",
-    "canonicalProjectHash": "sha256:400e6aaa936131ff3969a418aae1cac076a7211352d86ce0ea0f93340fb12907",
-    "lastBundleAt": "2026-07-26T18:11:00.387Z",
-    "lastBundleRunId": "1785089460387-dd475f43-e0d8-4284-bba7-685134fd9af2-DevAIb-Repo-App",
-    "lastPatchAt": "2026-07-26T18:11:00.228Z",
-    "lastPatchHash": "sha256:d38ceeb5bf7fbacb7a0b8bbd4d29cb6b4f6ed0b5ca0d5f0bf89be4f67f274203",
-    "lastPatchId": "DEVAIB-REPO-APP-CANONICAL-DEMO-026",
-    "previousCanonicalProjectHash": "sha256:764ce3967ae6d1395aba5ef850dba231790c2d6d5aaa78cef7e2e3802f15dd4e"
+    "canonicalProjectHash": "sha256:9a1ea61c0e9e919a77bf64011bce527b8e44503ce83d85e932753f1c0cd183a4",
+    "lastBundleAt": "2026-07-26T18:17:55.797Z",
+    "lastBundleRunId": "1785089875797-ad8f6664-bb2a-4e0f-a583-5819fdf35a1b-DevAIb-Repo-App",
+    "lastPatchAt": "2026-07-26T18:17:55.643Z",
+    "lastPatchHash": "sha256:c2c35a078eae92df47c37f741ca481a2cb7441328b5b58dab0880453319c9f36",
+    "lastPatchId": "DEVAIB-REPO-APP-CUSTOM-SITE-DEMO-027",
+    "previousCanonicalProjectHash": "sha256:400e6aaa936131ff3969a418aae1cac076a7211352d86ce0ea0f93340fb12907"
   },
   "format": "patchdock/continuity",
   "internal": {
@@ -39,7 +39,8 @@
       "1785089153735-5c5a5607-56be-402f-a366-d56068c191f3-DevAIb-Repo-App",
       "1785089259589-8001e482-aee2-4a19-801b-26ac33dc2128-DevAIb-Repo-App",
       "1785089355868-2a613819-0841-48c8-8b56-6e8d37827346-DevAIb-Repo-App",
-      "1785089460387-dd475f43-e0d8-4284-bba7-685134fd9af2-DevAIb-Repo-App"
+      "1785089460387-dd475f43-e0d8-4284-bba7-685134fd9af2-DevAIb-Repo-App",
+      "1785089875797-ad8f6664-bb2a-4e0f-a583-5819fdf35a1b-DevAIb-Repo-App"
     ],
     "accountedPatchEventIds": [
       "1785080611105-5a5f4725:applied:2026-07-26T15:43:32.266Z",
@@ -67,7 +68,8 @@
       "1785089152188-d9654621:applied:2026-07-26T18:05:53.555Z",
       "1785089257528-1f59e258:applied:2026-07-26T18:07:39.450Z",
       "1785089353940-68ac195d:applied:2026-07-26T18:09:15.715Z",
-      "1785089458938-3f818490:applied:2026-07-26T18:11:00.228Z"
+      "1785089458938-3f818490:applied:2026-07-26T18:11:00.228Z",
+      "1785089874420-8e71c9b2:applied:2026-07-26T18:17:55.643Z"
     ]
   },
   "project": {
@@ -75,6 +77,15 @@
     "name": "DevAIb-Repo-App"
   },
   "recentCanonicalHashes": [
+    {
+      "canonicalHashMode": "bundle-included-content-hashes-v1",
+      "generatedAt": "2026-07-26T18:17:55.797Z",
+      "hash": "sha256:9a1ea61c0e9e919a77bf64011bce527b8e44503ce83d85e932753f1c0cd183a4",
+      "patchId": "DEVAIB-REPO-APP-CUSTOM-SITE-DEMO-027",
+      "previousHash": "sha256:400e6aaa936131ff3969a418aae1cac076a7211352d86ce0ea0f93340fb12907",
+      "runId": "1785089875797-ad8f6664-bb2a-4e0f-a583-5819fdf35a1b-DevAIb-Repo-App",
+      "source": "auto-after-apply"
+    },
     {
       "canonicalHashMode": "bundle-included-content-hashes-v1",
       "generatedAt": "2026-07-26T18:11:00.387Z",
@@ -155,18 +166,17 @@
       "previousHash": "sha256:5672b9984375e4545272bb3d5f52c5f7ef418a6e80b221a911cf507d228c5ae0",
       "runId": "1785088517634-b8403a5f-dd99-4fde-9445-c042442f3fb3-DevAIb-Repo-App",
       "source": "auto-after-apply"
-    },
-    {
-      "canonicalHashMode": "bundle-included-content-hashes-v1",
-      "generatedAt": "2026-07-26T17:53:03.984Z",
-      "hash": "sha256:5672b9984375e4545272bb3d5f52c5f7ef418a6e80b221a911cf507d228c5ae0",
-      "patchId": "DEVAIB-REPO-APP-RUNTIME-INTERACTION-FOUNDATION-017",
-      "previousHash": "sha256:17ed08732cda8a71dc4d26dbabe46fa4a2163333f1c3bbb0882d6f6534346af6",
-      "runId": "1785088383984-949abd00-3333-4b32-b932-6cccae2a8d50-DevAIb-Repo-App",
-      "source": "auto-after-apply"
     }
   ],
   "recentPatches": [
+    {
+      "appliedAt": "2026-07-26T18:17:55.643Z",
+      "patchHash": "sha256:c2c35a078eae92df47c37f741ca481a2cb7441328b5b58dab0880453319c9f36",
+      "patchId": "DEVAIB-REPO-APP-CUSTOM-SITE-DEMO-027",
+      "patchRecordId": "1785089874420-8e71c9b2",
+      "postApplyHash": "sha256:9a1ea61c0e9e919a77bf64011bce527b8e44503ce83d85e932753f1c0cd183a4",
+      "prePatchHash": "sha256:400e6aaa936131ff3969a418aae1cac076a7211352d86ce0ea0f93340fb12907"
+    },
     {
       "appliedAt": "2026-07-26T18:11:00.228Z",
       "patchHash": "sha256:d38ceeb5bf7fbacb7a0b8bbd4d29cb6b4f6ed0b5ca0d5f0bf89be4f67f274203",
@@ -318,24 +328,16 @@
       "patchRecordId": "1785087335211-9cfb26ac",
       "postApplyHash": "sha256:b07ca74bbcfda3440f1248b8004903d6f00a71e786e92882fc095445cd4ff6d4",
       "prePatchHash": "sha256:0ad0c5049bd62a16ccab31081886f2ff57e17ee6fb31aa7da75ecd763269e76c"
-    },
-    {
-      "appliedAt": "2026-07-26T17:28:43.446Z",
-      "patchHash": "sha256:630c656e20477c4e2d878cde7ad90752980d439aa7d01defe6112b1ae6779a4d",
-      "patchId": "DEVAIB-REPO-APP-MIT-LICENSE-007",
-      "patchRecordId": "1785086922169-095c79f1",
-      "postApplyHash": "sha256:0ad0c5049bd62a16ccab31081886f2ff57e17ee6fb31aa7da75ecd763269e76c",
-      "prePatchHash": "sha256:b84cbfd8da62d98d2bc6b0321d619208f61cd33a6ceb959da410f26a08b878f4"
     }
   ],
   "totals": {
-    "bundlesGenerated": 27,
-    "canonicalHashTransitions": 26,
-    "patchesApplied": 26,
+    "bundlesGenerated": 28,
+    "canonicalHashTransitions": 27,
+    "patchesApplied": 27,
     "patchesFailed": 0,
     "patchesUndone": 0
   },
   "totalsSince": "2026-07-26T15:36:05.339Z",
-  "updatedAt": "2026-07-26T18:11:01.401Z",
+  "updatedAt": "2026-07-26T18:17:56.220Z",
   "version": 1
 }
