@@ -1,0 +1,251 @@
+{
+  "id": "default",
+  "name": "Default instrumented application",
+  "match": {
+    "fallback": true
+  },
+  "values": {
+    "primary": {
+      "cssVariable": "--text-1",
+      "fallback": "#eef4fb"
+    },
+    "secondary": {
+      "cssVariable": "--text-2",
+      "fallback": "#c0cad7"
+    },
+    "muted": {
+      "cssVariable": "--text-3",
+      "fallback": "#8795a6"
+    },
+    "accent": {
+      "cssVariable": "--accent",
+      "fallback": "#65d4c4"
+    },
+    "questionHeader": {
+      "cssVariable": "--text-1",
+      "fallback": "#eef4fb"
+    },
+    "pageBackground": {
+      "cssVariable": "--bg-0",
+      "fallback": "#090d12"
+    },
+    "panelBackground": {
+      "cssVariable": "--bg-1",
+      "fallback": "#0d1219"
+    },
+    "surfaceBackground": {
+      "cssVariable": "--bg-2",
+      "fallback": "#121923"
+    },
+    "elevatedBackground": {
+      "cssVariable": "--bg-3",
+      "fallback": "#17202b"
+    },
+    "controlBackground": {
+      "cssVariable": "--bg-2",
+      "fallback": "#121923"
+    },
+    "inputBackground": "#0c1118",
+    "activeBackground": "#15302f",
+    "canvasBackground": "#0c1118",
+    "actionPrimaryBackground": "#0d6efd",
+    "actionSecondaryBackground": "#6c757d",
+    "actionSuccessBackground": "#198754",
+    "actionInfoBackground": "#0dcaf0",
+    "actionWarningBackground": "#ffc107",
+    "actionDangerBackground": "#dc3545",
+    "actionTextLight": "#ffffff",
+    "actionTextDark": "#212529"
+  },
+  "swatches": [
+    {
+      "group": "Text",
+      "meaning": "text",
+      "key": "primary",
+      "name": "Primary text",
+      "detail": "Main readable text",
+      "property": "color",
+      "selector": "[data-color-token=\"primary\"], [data-review-color-token=\"primary\"]"
+    },
+    {
+      "group": "Text",
+      "meaning": "text",
+      "key": "secondary",
+      "name": "Secondary text",
+      "detail": "Explanatory copy",
+      "property": "color",
+      "selector": "[data-color-token=\"secondary\"], [data-review-color-token=\"secondary\"]"
+    },
+    {
+      "group": "Text",
+      "meaning": "text",
+      "key": "muted",
+      "name": "Muted text",
+      "detail": "Metadata and quiet labels",
+      "property": "color",
+      "selector": "[data-color-token=\"muted\"], [data-review-color-token=\"muted\"]"
+    },
+    {
+      "group": "Text",
+      "meaning": "text",
+      "key": "accent",
+      "name": "Accent",
+      "detail": "Active and highlighted text",
+      "property": "color",
+      "selector": "[data-color-token=\"accent\"], [data-review-color-token=\"accent\"]"
+    },
+    {
+      "group": "Text",
+      "meaning": "text",
+      "key": "questionHeader",
+      "name": "Question header",
+      "detail": "[QUESTION HEADER] title",
+      "property": "color",
+      "selector": "[data-color-token=\"question-header\"], [data-review-color-token=\"question-header\"], [data-design-region=\"question-header\"] h1"
+    },
+    {
+      "group": "Backgrounds",
+      "meaning": "backgrounds",
+      "key": "pageBackground",
+      "name": "Page background",
+      "detail": "Application and workspace base",
+      "property": "background",
+      "selector": "[data-bg-token=\"page\"]"
+    },
+    {
+      "group": "Backgrounds",
+      "meaning": "backgrounds",
+      "key": "panelBackground",
+      "name": "Panel background",
+      "detail": "Navigation, inspector, and cards",
+      "property": "background",
+      "selector": "[data-bg-token=\"panel\"]"
+    },
+    {
+      "group": "Backgrounds",
+      "meaning": "backgrounds",
+      "key": "surfaceBackground",
+      "name": "Surface background",
+      "detail": "Rows, metrics, and grouped surfaces",
+      "property": "background",
+      "selector": "[data-bg-token=\"surface\"]"
+    },
+    {
+      "group": "Backgrounds",
+      "meaning": "backgrounds",
+      "key": "elevatedBackground",
+      "name": "Elevated background",
+      "detail": "Headers, menus, and floating surfaces",
+      "property": "background",
+      "selector": "[data-bg-token=\"elevated\"]"
+    },
+    {
+      "group": "Backgrounds",
+      "meaning": "backgrounds",
+      "key": "controlBackground",
+      "name": "Control background",
+      "detail": "Buttons, tabs, and selectors",
+      "property": "background",
+      "selector": "[data-bg-token=\"control\"]"
+    },
+    {
+      "group": "Backgrounds",
+      "meaning": "backgrounds",
+      "key": "inputBackground",
+      "name": "Input background",
+      "detail": "Fields, editors, and command input",
+      "property": "background",
+      "selector": "[data-bg-token=\"input\"]"
+    },
+    {
+      "group": "Backgrounds",
+      "meaning": "backgrounds",
+      "key": "activeBackground",
+      "name": "Active background",
+      "detail": "Selected and active states",
+      "property": "background",
+      "selector": "[data-bg-token=\"active\"]"
+    },
+    {
+      "group": "Backgrounds",
+      "meaning": "backgrounds",
+      "key": "canvasBackground",
+      "name": "Canvas background",
+      "detail": "Diagram and resource canvases",
+      "property": "background",
+      "selector": "[data-bg-token=\"canvas\"]"
+    },
+    {
+      "group": "Action elements",
+      "meaning": "action-surfaces",
+      "key": "actionPrimaryBackground",
+      "name": "Action primary",
+      "detail": "Primary buttons, active tabs, and selected tags",
+      "property": "background",
+      "selector": "[data-action-bg-token=\"primary\"]"
+    },
+    {
+      "group": "Action elements",
+      "meaning": "action-surfaces",
+      "key": "actionSecondaryBackground",
+      "name": "Action secondary",
+      "detail": "Secondary buttons and neutral action tags",
+      "property": "background",
+      "selector": "[data-action-bg-token=\"secondary\"]"
+    },
+    {
+      "group": "Action elements",
+      "meaning": "action-surfaces",
+      "key": "actionSuccessBackground",
+      "name": "Action success",
+      "detail": "Accepted, ready, and positive states",
+      "property": "background",
+      "selector": "[data-action-bg-token=\"success\"]"
+    },
+    {
+      "group": "Action elements",
+      "meaning": "action-surfaces",
+      "key": "actionInfoBackground",
+      "name": "Action info",
+      "detail": "Open, informational, and review states",
+      "property": "background",
+      "selector": "[data-action-bg-token=\"info\"]"
+    },
+    {
+      "group": "Action elements",
+      "meaning": "action-surfaces",
+      "key": "actionWarningBackground",
+      "name": "Action warning",
+      "detail": "Draft and warning states",
+      "property": "background",
+      "selector": "[data-action-bg-token=\"warning\"]"
+    },
+    {
+      "group": "Action elements",
+      "meaning": "action-surfaces",
+      "key": "actionDangerBackground",
+      "name": "Action danger",
+      "detail": "Blocked, destructive, and critical states",
+      "property": "background",
+      "selector": "[data-action-bg-token=\"danger\"]"
+    },
+    {
+      "group": "Action elements",
+      "meaning": "action-text",
+      "key": "actionTextLight",
+      "name": "Action text - light",
+      "detail": "Text and icons on dark or saturated actions",
+      "property": "color",
+      "selector": "[data-action-text-token=\"light\"]"
+    },
+    {
+      "group": "Action elements",
+      "meaning": "action-text",
+      "key": "actionTextDark",
+      "name": "Action text - dark",
+      "detail": "Text and icons on pale warning and info actions",
+      "property": "color",
+      "selector": "[data-action-text-token=\"dark\"]"
+    }
+  ]
+}

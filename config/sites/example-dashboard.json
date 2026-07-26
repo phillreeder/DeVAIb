@@ -1,0 +1,32 @@
+{
+  "id": "example-dashboard",
+  "name": "Example dashboard with additional targets",
+  "extends": "default",
+  "match": {
+    "pathIncludes": "/custom-site/"
+  },
+  "values": {
+    "workspaceRailBackground": "#1d2733",
+    "workspaceRailText": "#eef4fb"
+  },
+  "swatches": [
+    {
+      "group": "Backgrounds",
+      "meaning": "backgrounds",
+      "key": "workspaceRailBackground",
+      "name": "Workspace rail",
+      "detail": "Site-specific navigation rail",
+      "property": "background",
+      "selector": "[data-demo-swatch=\"workspace-rail\"]"
+    },
+    {
+      "group": "Text",
+      "meaning": "text",
+      "key": "workspaceRailText",
+      "name": "Workspace rail text",
+      "detail": "Site-specific navigation rail text",
+      "property": "color",
+      "selector": "[data-demo-swatch=\"workspace-rail-text\"]"
+    }
+  ]
+}
