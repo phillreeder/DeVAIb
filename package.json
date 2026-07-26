@@ -1,8 +1,44 @@
 {
   "name": "devaib",
   "version": "0.1.0",
-  "description": "Embeddable in-browser design review widget for de-vibing AI-generated interfaces.",
+  "description": "Embeddable live design review and design-token editor for instrumented web interfaces.",
   "type": "module",
   "license": "MIT",
-  "author": "Phillip Reeder"
+  "author": "Phillip Reeder",
+  "main": "dist/devaib.js",
+  "browser": "dist/devaib.js",
+  "files": [
+    "dist",
+    "config",
+    "docs",
+    "README.md",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "LICENSE.md"
+  ],
+  "scripts": {
+    "generate:config": "node scripts/generate-config.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "npm run generate:config && npm run build && npm test",
+    "prepack": "npm run check",
+    "release:check": "npm run check && node scripts/release-check.mjs",
+    "prepublishOnly": "npm run release:check"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "theme-editor",
+    "live-preview",
+    "developer-tools"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "unpkg": "dist/devaib.js",
+  "jsdelivr": "dist/devaib.js",
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  }
 }
