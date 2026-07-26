@@ -77,7 +77,7 @@ Application-specific swatches are declared in `config/sites/` and may point to a
 
 ## 4. Open and use the widget
 
-Open DevAIb from its floating launcher. The widget header displays the product name and current package version, for example `DevAIb v0.1.0`. The title uses a serifed capital `I` so the product name remains visually unambiguous. The main tabs are:
+Open DevAIb from its floating launcher. The widget header displays the product name and current package version, for example `DevAIb v0.1.0`.
 
 - **Typography** - font family, size, weight, line height and spacing;
 - **Colour** - bundled palettes and individual semantic swatches;
