@@ -1,6 +1,8 @@
 # DevAIb
 
-DevAIb is an embeddable in-browser design review widget. It lets developers and designers inspect labelled regions, adjust typography, colours, shape, borders, effects, components, surfaces, density and motion with immediate live preview, and save complete style profiles.
+DevAIb exists to stop every AI-built app from looking like it attended the same vibecode bootcamp: dark sidebar, purple glow, rounded cards, job done.
+
+It is not magic, and it will not make every design perfect. It simply makes it easier to inspect an interface, think through different colours and styling choices, and apply them with immediate live preview before the vibecode look becomes permanent.
 
 ## Reconstruction
 
