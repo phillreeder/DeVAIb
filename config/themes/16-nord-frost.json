@@ -1,0 +1,22 @@
+{
+  "id": "nord-frost",
+  "name": "Nord frost",
+  "mode": "dark",
+  "category": "hard",
+  "order": 16,
+  "values": {
+    "primary": "#eceff4",
+    "secondary": "#d8dee9",
+    "muted": "#8995a8",
+    "accent": "#88c0d0",
+    "questionHeader": "#e5eef5",
+    "pageBackground": "#242933",
+    "panelBackground": "#2e3440",
+    "surfaceBackground": "#353c4a",
+    "elevatedBackground": "#3b4352",
+    "controlBackground": "#353c4a",
+    "inputBackground": "#292f3a",
+    "activeBackground": "#3b5662",
+    "canvasBackground": "#272d37"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "warm-neutral",
+  "name": "Warm neutral",
+  "mode": "dark",
+  "category": "balanced",
+  "order": 11,
+  "values": {
+    "primary": "#f4eee6",
+    "secondary": "#d7cabd",
+    "muted": "#a69789",
+    "accent": "#e0a45c",
+    "questionHeader": "#f7e8d5",
+    "pageBackground": "#11100e",
+    "panelBackground": "#191714",
+    "surfaceBackground": "#23201c",
+    "elevatedBackground": "#2f2b25",
+    "controlBackground": "#28241f",
+    "inputBackground": "#151310",
+    "activeBackground": "#433322",
+    "canvasBackground": "#14120f"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "tokyo-midnight",
+  "name": "Tokyo midnight",
+  "mode": "dark",
+  "category": "hard",
+  "order": 18,
+  "values": {
+    "primary": "#c0caf5",
+    "secondary": "#a9b1d6",
+    "muted": "#737aa2",
+    "accent": "#7aa2f7",
+    "questionHeader": "#d5ddff",
+    "pageBackground": "#16161e",
+    "panelBackground": "#1a1b26",
+    "surfaceBackground": "#202334",
+    "elevatedBackground": "#292e42",
+    "controlBackground": "#22263a",
+    "inputBackground": "#171925",
+    "activeBackground": "#2d3f69",
+    "canvasBackground": "#181a25"
+  }
+}

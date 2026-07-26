@@ -1,0 +1,22 @@
+{
+  "id": "mocha-lavender",
+  "name": "Mocha lavender",
+  "mode": "dark",
+  "category": "pastel",
+  "order": 19,
+  "values": {
+    "primary": "#cdd6f4",
+    "secondary": "#bac2de",
+    "muted": "#7f849c",
+    "accent": "#cba6f7",
+    "questionHeader": "#e4d5ff",
+    "pageBackground": "#11111b",
+    "panelBackground": "#181825",
+    "surfaceBackground": "#1e1e2e",
+    "elevatedBackground": "#313244",
+    "controlBackground": "#252537",
+    "inputBackground": "#141420",
+    "activeBackground": "#49395f",
+    "canvasBackground": "#13131d"
+  }
+}

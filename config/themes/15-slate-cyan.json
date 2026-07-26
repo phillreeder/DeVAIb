@@ -1,0 +1,22 @@
+{
+  "id": "slate-cyan",
+  "name": "Slate cyan",
+  "mode": "dark",
+  "category": "balanced",
+  "order": 15,
+  "values": {
+    "primary": "#eef8fa",
+    "secondary": "#c2d5da",
+    "muted": "#8da3aa",
+    "accent": "#63d5e5",
+    "questionHeader": "#ddf6fa",
+    "pageBackground": "#081014",
+    "panelBackground": "#0d181d",
+    "surfaceBackground": "#132229",
+    "elevatedBackground": "#1a2e37",
+    "controlBackground": "#16272e",
+    "inputBackground": "#0a1519",
+    "activeBackground": "#1d4450",
+    "canvasBackground": "#091418"
+  }
+}

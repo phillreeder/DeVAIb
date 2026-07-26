@@ -1,0 +1,22 @@
+{
+  "id": "forest-circuit",
+  "name": "Forest circuit",
+  "mode": "dark",
+  "category": "balanced",
+  "order": 13,
+  "values": {
+    "primary": "#effcf3",
+    "secondary": "#c5dccb",
+    "muted": "#89a493",
+    "accent": "#68d391",
+    "questionHeader": "#dff7e7",
+    "pageBackground": "#08110c",
+    "panelBackground": "#0d1a12",
+    "surfaceBackground": "#122419",
+    "elevatedBackground": "#193124",
+    "controlBackground": "#152a1e",
+    "inputBackground": "#0a160f",
+    "activeBackground": "#234c35",
+    "canvasBackground": "#09150e"
+  }
+}

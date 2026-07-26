@@ -1,0 +1,22 @@
+{
+  "id": "deep-emerald",
+  "name": "Deep emerald",
+  "mode": "dark",
+  "category": "hard",
+  "order": 14,
+  "values": {
+    "primary": "#effdf9",
+    "secondary": "#c1ddd4",
+    "muted": "#85a49a",
+    "accent": "#4fd1ae",
+    "questionHeader": "#d9f8ee",
+    "pageBackground": "#06120f",
+    "panelBackground": "#0a1b17",
+    "surfaceBackground": "#0f2620",
+    "elevatedBackground": "#16332b",
+    "controlBackground": "#122b24",
+    "inputBackground": "#081713",
+    "activeBackground": "#1d4d40",
+    "canvasBackground": "#071611"
+  }
+}

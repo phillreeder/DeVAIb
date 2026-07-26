@@ -1,0 +1,22 @@
+{
+  "id": "midnight-mono",
+  "name": "Midnight mono",
+  "mode": "dark",
+  "category": "hard",
+  "order": 20,
+  "values": {
+    "primary": "#f1f3f5",
+    "secondary": "#c8cdd2",
+    "muted": "#8e969e",
+    "accent": "#d5d9de",
+    "questionHeader": "#ffffff",
+    "pageBackground": "#090a0c",
+    "panelBackground": "#0f1114",
+    "surfaceBackground": "#16191d",
+    "elevatedBackground": "#20242a",
+    "controlBackground": "#191d22",
+    "inputBackground": "#0c0e11",
+    "activeBackground": "#30363d",
+    "canvasBackground": "#0b0d10"
+  }
+}

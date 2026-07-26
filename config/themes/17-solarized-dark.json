@@ -1,0 +1,22 @@
+{
+  "id": "solarized-dark",
+  "name": "Solarized dark",
+  "mode": "dark",
+  "category": "hard",
+  "order": 17,
+  "values": {
+    "primary": "#eee8d5",
+    "secondary": "#c7c1ad",
+    "muted": "#839496",
+    "accent": "#2aa198",
+    "questionHeader": "#f3ead1",
+    "pageBackground": "#002b36",
+    "panelBackground": "#073642",
+    "surfaceBackground": "#0b3f4b",
+    "elevatedBackground": "#124b57",
+    "controlBackground": "#0d414d",
+    "inputBackground": "#00323d",
+    "activeBackground": "#155d5a",
+    "canvasBackground": "#00313b"
+  }
+}

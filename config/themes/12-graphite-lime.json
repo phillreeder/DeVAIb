@@ -1,0 +1,22 @@
+{
+  "id": "graphite-lime",
+  "name": "Graphite lime",
+  "mode": "dark",
+  "category": "stark",
+  "order": 12,
+  "values": {
+    "primary": "#f3f8ed",
+    "secondary": "#cbd8c1",
+    "muted": "#91a186",
+    "accent": "#a8dc67",
+    "questionHeader": "#e5f4d3",
+    "pageBackground": "#0c100a",
+    "panelBackground": "#121811",
+    "surfaceBackground": "#192218",
+    "elevatedBackground": "#222e20",
+    "controlBackground": "#1c271b",
+    "inputBackground": "#0f150e",
+    "activeBackground": "#314527",
+    "canvasBackground": "#0e140d"
+  }
+}
