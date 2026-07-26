@@ -1,0 +1,22 @@
+{
+  "id": "mint-glass",
+  "name": "Mint glass",
+  "mode": "light",
+  "category": "pastel",
+  "order": 30,
+  "values": {
+    "primary": "#1f3833",
+    "secondary": "#4f6e67",
+    "muted": "#78938d",
+    "accent": "#5cc7ac",
+    "questionHeader": "#2a6557",
+    "pageBackground": "#eef9f5",
+    "panelBackground": "#fbfffd",
+    "surfaceBackground": "#f5fbf8",
+    "elevatedBackground": "#e1f2eb",
+    "controlBackground": "#e6f5ef",
+    "inputBackground": "#fbfffd",
+    "activeBackground": "#cef0e3",
+    "canvasBackground": "#f9fefc"
+  }
+}

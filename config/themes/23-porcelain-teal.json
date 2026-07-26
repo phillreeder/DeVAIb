@@ -1,0 +1,22 @@
+{
+  "id": "porcelain-teal",
+  "name": "Porcelain teal",
+  "mode": "light",
+  "category": "balanced",
+  "order": 23,
+  "values": {
+    "primary": "#15322f",
+    "secondary": "#3d5d58",
+    "muted": "#6f8884",
+    "accent": "#0f9f8e",
+    "questionHeader": "#0f3b35",
+    "pageBackground": "#eef8f6",
+    "panelBackground": "#ffffff",
+    "surfaceBackground": "#f3faf8",
+    "elevatedBackground": "#e3f2ef",
+    "controlBackground": "#e6f4f1",
+    "inputBackground": "#ffffff",
+    "activeBackground": "#ccebe5",
+    "canvasBackground": "#f8fcfb"
+  }
+}

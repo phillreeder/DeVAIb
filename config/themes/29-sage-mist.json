@@ -1,0 +1,22 @@
+{
+  "id": "sage-mist",
+  "name": "Sage mist",
+  "mode": "light",
+  "category": "pastel",
+  "order": 29,
+  "values": {
+    "primary": "#26372b",
+    "secondary": "#566b5a",
+    "muted": "#809184",
+    "accent": "#79a981",
+    "questionHeader": "#385c41",
+    "pageBackground": "#f1f7f1",
+    "panelBackground": "#fbfefb",
+    "surfaceBackground": "#f6faf6",
+    "elevatedBackground": "#e5efe6",
+    "controlBackground": "#eaf3eb",
+    "inputBackground": "#fbfefb",
+    "activeBackground": "#d7e9d9",
+    "canvasBackground": "#fbfefb"
+  }
+}

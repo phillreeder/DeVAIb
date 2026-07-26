@@ -1,0 +1,22 @@
+{
+  "id": "soft-indigo",
+  "name": "Soft indigo",
+  "mode": "light",
+  "category": "balanced",
+  "order": 24,
+  "values": {
+    "primary": "#20213d",
+    "secondary": "#4d4f72",
+    "muted": "#777a9b",
+    "accent": "#6366f1",
+    "questionHeader": "#29275c",
+    "pageBackground": "#f1f2fb",
+    "panelBackground": "#ffffff",
+    "surfaceBackground": "#f6f6fd",
+    "elevatedBackground": "#e8e9f8",
+    "controlBackground": "#ececfa",
+    "inputBackground": "#ffffff",
+    "activeBackground": "#dddfff",
+    "canvasBackground": "#fafaff"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "peach-cream",
+  "name": "Peach cream",
+  "mode": "light",
+  "category": "pastel",
+  "order": 27,
+  "values": {
+    "primary": "#432d22",
+    "secondary": "#765b4c",
+    "muted": "#9c8577",
+    "accent": "#f59e70",
+    "questionHeader": "#74442d",
+    "pageBackground": "#fff4ec",
+    "panelBackground": "#fffdfb",
+    "surfaceBackground": "#fff8f3",
+    "elevatedBackground": "#f8e8dc",
+    "controlBackground": "#faede3",
+    "inputBackground": "#fffdfb",
+    "activeBackground": "#fde0cf",
+    "canvasBackground": "#fffaf7"
+  }
+}

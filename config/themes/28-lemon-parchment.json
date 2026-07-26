@@ -1,0 +1,22 @@
+{
+  "id": "lemon-parchment",
+  "name": "Lemon parchment",
+  "mode": "light",
+  "category": "pastel",
+  "order": 28,
+  "values": {
+    "primary": "#39351f",
+    "secondary": "#6b6548",
+    "muted": "#918b6d",
+    "accent": "#d4ad36",
+    "questionHeader": "#5f5318",
+    "pageBackground": "#fbf8e9",
+    "panelBackground": "#fffef8",
+    "surfaceBackground": "#fdfbf1",
+    "elevatedBackground": "#f3efd7",
+    "controlBackground": "#f6f2de",
+    "inputBackground": "#fffef8",
+    "activeBackground": "#f4eab8",
+    "canvasBackground": "#fffef9"
+  }
+}

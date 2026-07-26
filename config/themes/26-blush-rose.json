@@ -1,0 +1,22 @@
+{
+  "id": "blush-rose",
+  "name": "Blush rose",
+  "mode": "light",
+  "category": "pastel",
+  "order": 26,
+  "values": {
+    "primary": "#3f2931",
+    "secondary": "#765661",
+    "muted": "#9c7f89",
+    "accent": "#f28ca8",
+    "questionHeader": "#6f3448",
+    "pageBackground": "#fbf1f4",
+    "panelBackground": "#fffafb",
+    "surfaceBackground": "#fdf6f8",
+    "elevatedBackground": "#f5e4e9",
+    "controlBackground": "#f7e9ed",
+    "inputBackground": "#fffafb",
+    "activeBackground": "#f8dbe3",
+    "canvasBackground": "#fffafb"
+  }
+}

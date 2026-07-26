@@ -1,0 +1,22 @@
+{
+  "id": "cloud-blue",
+  "name": "Cloud blue",
+  "mode": "light",
+  "category": "balanced",
+  "order": 22,
+  "values": {
+    "primary": "#172033",
+    "secondary": "#40516a",
+    "muted": "#6f7e92",
+    "accent": "#3b82f6",
+    "questionHeader": "#10213d",
+    "pageBackground": "#eef4fb",
+    "panelBackground": "#ffffff",
+    "surfaceBackground": "#f4f7fb",
+    "elevatedBackground": "#e7eef8",
+    "controlBackground": "#e9f0fa",
+    "inputBackground": "#ffffff",
+    "activeBackground": "#d9e9ff",
+    "canvasBackground": "#f8fbff"
+  }
+}

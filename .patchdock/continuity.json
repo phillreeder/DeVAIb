@@ -2,13 +2,13 @@
   "createdAt": "2026-07-26T15:36:05.339Z",
   "current": {
     "canonicalHashMode": "bundle-included-content-hashes-v1",
-    "canonicalProjectHash": "sha256:3c3a4f6817278401bde9dac8573f07d28cfa9d830cb02674fd518d3b59e77e0b",
-    "lastBundleAt": "2026-07-26T17:42:56.390Z",
-    "lastBundleRunId": "1785087776390-c92b1a50-d83a-4510-80ea-400d3416a14c-DevAIb-Repo-App",
-    "lastPatchAt": "2026-07-26T17:42:56.255Z",
-    "lastPatchHash": "sha256:716d9257ba61381762fdc9ce6e36f57b8519a54f6f34b37a4cbc5412e06843b9",
-    "lastPatchId": "DEVAIB-REPO-APP-EXTENDED-DARK-THEMES-012",
-    "previousCanonicalProjectHash": "sha256:bc35b704e8b4ca45952728a2f6e7a9d00fba36da934f7c5ac5277d107c009fc3"
+    "canonicalProjectHash": "sha256:5c9db0ee2b457dceaaad0a34fd65517b72203617e73678eb34dd85aefcd18398",
+    "lastBundleAt": "2026-07-26T17:44:32.455Z",
+    "lastBundleRunId": "1785087872455-a4b2605b-e0a6-4a46-922f-6ac892db7197-DevAIb-Repo-App",
+    "lastPatchAt": "2026-07-26T17:44:32.321Z",
+    "lastPatchHash": "sha256:83f0a18f4b2ec10e34f53cd40b307cd8d59a51d0a5ef95120870bf6ff09f1f9f",
+    "lastPatchId": "DEVAIB-REPO-APP-TRANSITIONAL-LIGHT-THEMES-013",
+    "previousCanonicalProjectHash": "sha256:3c3a4f6817278401bde9dac8573f07d28cfa9d830cb02674fd518d3b59e77e0b"
   },
   "format": "patchdock/continuity",
   "internal": {
@@ -25,7 +25,8 @@
       "1785087451115-54cba79f-68fc-41d3-acf0-16ac0f69aa15-DevAIb-Repo-App",
       "1785087561356-7488525b-37a2-4f2b-b8ce-236edf93c9e7-DevAIb-Repo-App",
       "1785087657882-ced03044-63b0-403a-bcab-db7185e75090-DevAIb-Repo-App",
-      "1785087776390-c92b1a50-d83a-4510-80ea-400d3416a14c-DevAIb-Repo-App"
+      "1785087776390-c92b1a50-d83a-4510-80ea-400d3416a14c-DevAIb-Repo-App",
+      "1785087872455-a4b2605b-e0a6-4a46-922f-6ac892db7197-DevAIb-Repo-App"
     ],
     "accountedPatchEventIds": [
       "1785080611105-5a5f4725:applied:2026-07-26T15:43:32.266Z",
@@ -39,7 +40,8 @@
       "1785087449720-4db06507:applied:2026-07-26T17:37:30.944Z",
       "1785087560040-23cc97e5:applied:2026-07-26T17:39:21.215Z",
       "1785087656591-9c488fe4:applied:2026-07-26T17:40:57.726Z",
-      "1785087775049-5d1a99c5:applied:2026-07-26T17:42:56.255Z"
+      "1785087775049-5d1a99c5:applied:2026-07-26T17:42:56.255Z",
+      "1785087870522-ff50967c:applied:2026-07-26T17:44:32.321Z"
     ]
   },
   "project": {
@@ -47,6 +49,15 @@
     "name": "DevAIb-Repo-App"
   },
   "recentCanonicalHashes": [
+    {
+      "canonicalHashMode": "bundle-included-content-hashes-v1",
+      "generatedAt": "2026-07-26T17:44:32.455Z",
+      "hash": "sha256:5c9db0ee2b457dceaaad0a34fd65517b72203617e73678eb34dd85aefcd18398",
+      "patchId": "DEVAIB-REPO-APP-TRANSITIONAL-LIGHT-THEMES-013",
+      "previousHash": "sha256:3c3a4f6817278401bde9dac8573f07d28cfa9d830cb02674fd518d3b59e77e0b",
+      "runId": "1785087872455-a4b2605b-e0a6-4a46-922f-6ac892db7197-DevAIb-Repo-App",
+      "source": "auto-after-apply"
+    },
     {
       "canonicalHashMode": "bundle-included-content-hashes-v1",
       "generatedAt": "2026-07-26T17:42:56.390Z",
@@ -127,18 +138,17 @@
       "previousHash": "sha256:9c6df42e9f2d10ef9c2e09458a806b234c038e1d3107f05fe19e80ced9954e3b",
       "runId": "1785084362363-66db6643-f6a1-4263-b878-05e514982625-DevAIb-Repo-App",
       "source": "auto-after-apply"
-    },
-    {
-      "canonicalHashMode": "bundle-included-content-hashes-v1",
-      "generatedAt": "2026-07-26T16:30:40.543Z",
-      "hash": "sha256:9c6df42e9f2d10ef9c2e09458a806b234c038e1d3107f05fe19e80ced9954e3b",
-      "patchId": "DEVAIB-REPO-APP-README-RECONSTRUCTION-NOTE-003",
-      "previousHash": "sha256:dd2e3e68169cee764d4c2046273353c9fcc11dc3ad7716235adede4d933a3b23",
-      "runId": "1785083440543-fa8316b2-07a9-4102-931f-c32b608fad45-DevAIb-Repo-App",
-      "source": "auto-after-apply"
     }
   ],
   "recentPatches": [
+    {
+      "appliedAt": "2026-07-26T17:44:32.321Z",
+      "patchHash": "sha256:83f0a18f4b2ec10e34f53cd40b307cd8d59a51d0a5ef95120870bf6ff09f1f9f",
+      "patchId": "DEVAIB-REPO-APP-TRANSITIONAL-LIGHT-THEMES-013",
+      "patchRecordId": "1785087870522-ff50967c",
+      "postApplyHash": "sha256:5c9db0ee2b457dceaaad0a34fd65517b72203617e73678eb34dd85aefcd18398",
+      "prePatchHash": "sha256:3c3a4f6817278401bde9dac8573f07d28cfa9d830cb02674fd518d3b59e77e0b"
+    },
     {
       "appliedAt": "2026-07-26T17:42:56.255Z",
       "patchHash": "sha256:716d9257ba61381762fdc9ce6e36f57b8519a54f6f34b37a4cbc5412e06843b9",
@@ -237,13 +247,13 @@
     }
   ],
   "totals": {
-    "bundlesGenerated": 13,
-    "canonicalHashTransitions": 12,
-    "patchesApplied": 12,
+    "bundlesGenerated": 14,
+    "canonicalHashTransitions": 13,
+    "patchesApplied": 13,
     "patchesFailed": 0,
     "patchesUndone": 0
   },
   "totalsSince": "2026-07-26T15:36:05.339Z",
-  "updatedAt": "2026-07-26T17:42:56.720Z",
+  "updatedAt": "2026-07-26T17:44:32.758Z",
   "version": 1
 }

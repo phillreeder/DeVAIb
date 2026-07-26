@@ -1,0 +1,22 @@
+{
+  "id": "lavender-paper",
+  "name": "Lavender paper",
+  "mode": "light",
+  "category": "pastel",
+  "order": 25,
+  "values": {
+    "primary": "#30263f",
+    "secondary": "#665777",
+    "muted": "#8e819c",
+    "accent": "#a78bfa",
+    "questionHeader": "#513c74",
+    "pageBackground": "#f6f1fb",
+    "panelBackground": "#fffaff",
+    "surfaceBackground": "#faf6fd",
+    "elevatedBackground": "#eee5f6",
+    "controlBackground": "#f1e9f8",
+    "inputBackground": "#fffaff",
+    "activeBackground": "#e5d8f7",
+    "canvasBackground": "#fdfaff"
+  }
+}

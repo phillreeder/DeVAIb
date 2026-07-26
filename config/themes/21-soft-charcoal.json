@@ -1,0 +1,22 @@
+{
+  "id": "soft-charcoal",
+  "name": "Soft charcoal",
+  "mode": "dark",
+  "category": "balanced",
+  "order": 21,
+  "values": {
+    "primary": "#f2f2f0",
+    "secondary": "#d1d0cb",
+    "muted": "#97958d",
+    "accent": "#b8c2cc",
+    "questionHeader": "#fafaf7",
+    "pageBackground": "#121212",
+    "panelBackground": "#191919",
+    "surfaceBackground": "#222222",
+    "elevatedBackground": "#2d2d2d",
+    "controlBackground": "#252525",
+    "inputBackground": "#151515",
+    "activeBackground": "#383b3e",
+    "canvasBackground": "#141414"
+  }
+}
