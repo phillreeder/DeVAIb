@@ -1,0 +1,8 @@
+{
+  "name": "devaib",
+  "version": "0.1.0",
+  "description": "Embeddable in-browser design review widget for de-vibing AI-generated interfaces.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Phillip Reeder"
+}

@@ -2,13 +2,13 @@
   "createdAt": "2026-07-26T15:36:05.339Z",
   "current": {
     "canonicalHashMode": "bundle-included-content-hashes-v1",
-    "canonicalProjectHash": "sha256:1d1769a03173f8c8accdda1fa9b7eee3700d2676a877745e4e4d8b151c093789",
-    "lastBundleAt": "2026-07-26T16:50:50.180Z",
-    "lastBundleRunId": "1785084650180-4423ba01-3920-4276-b139-ea076c65c7ee-DevAIb-Repo-App",
-    "lastPatchAt": "2026-07-26T16:50:49.976Z",
-    "lastPatchHash": "sha256:ebe717c1bd4b4d35f92b5934a1b2fb9993acf44bf5be667aa8f5bb42bd2c63e5",
-    "lastPatchId": "DEVAIB-REPO-APP-README-PRODUCT-OVERVIEW-005",
-    "previousCanonicalProjectHash": "sha256:3861693f43739e419b96f612517e8dde3edb7d2113502ac0aa79a0712658e0e0"
+    "canonicalProjectHash": "sha256:b84cbfd8da62d98d2bc6b0321d619208f61cd33a6ceb959da410f26a08b878f4",
+    "lastBundleAt": "2026-07-26T17:18:52.941Z",
+    "lastBundleRunId": "1785086332941-63dc58e6-b770-4a65-9a04-8a1d65414360-DevAIb-Repo-App",
+    "lastPatchAt": "2026-07-26T17:18:52.762Z",
+    "lastPatchHash": "sha256:2674db500c27c87e87356bee29e8c7bb6d0915d3b1ab10f647de11befa1d9da7",
+    "lastPatchId": "DEVAIB-REPO-APP-PACKAGE-METADATA-006",
+    "previousCanonicalProjectHash": "sha256:1d1769a03173f8c8accdda1fa9b7eee3700d2676a877745e4e4d8b151c093789"
   },
   "format": "patchdock/continuity",
   "internal": {
@@ -18,14 +18,16 @@
       "1785083269837-dca2f912-0ee9-469a-b090-512f34f1c7a1-DevAIb-Repo-App",
       "1785083440543-fa8316b2-07a9-4102-931f-c32b608fad45-DevAIb-Repo-App",
       "1785084362363-66db6643-f6a1-4263-b878-05e514982625-DevAIb-Repo-App",
-      "1785084650180-4423ba01-3920-4276-b139-ea076c65c7ee-DevAIb-Repo-App"
+      "1785084650180-4423ba01-3920-4276-b139-ea076c65c7ee-DevAIb-Repo-App",
+      "1785086332941-63dc58e6-b770-4a65-9a04-8a1d65414360-DevAIb-Repo-App"
     ],
     "accountedPatchEventIds": [
       "1785080611105-5a5f4725:applied:2026-07-26T15:43:32.266Z",
       "1785083268396-e8cc483f:applied:2026-07-26T16:27:49.660Z",
       "1785083438496-7bdea44d:applied:2026-07-26T16:30:40.399Z",
       "1785084360356-0e67f93a:applied:2026-07-26T16:46:02.212Z",
-      "1785084648727-0ae9d157:applied:2026-07-26T16:50:49.976Z"
+      "1785084648727-0ae9d157:applied:2026-07-26T16:50:49.976Z",
+      "1785086331376-ee97144d:applied:2026-07-26T17:18:52.762Z"
     ]
   },
   "project": {
@@ -33,6 +35,15 @@
     "name": "DevAIb-Repo-App"
   },
   "recentCanonicalHashes": [
+    {
+      "canonicalHashMode": "bundle-included-content-hashes-v1",
+      "generatedAt": "2026-07-26T17:18:52.941Z",
+      "hash": "sha256:b84cbfd8da62d98d2bc6b0321d619208f61cd33a6ceb959da410f26a08b878f4",
+      "patchId": "DEVAIB-REPO-APP-PACKAGE-METADATA-006",
+      "previousHash": "sha256:1d1769a03173f8c8accdda1fa9b7eee3700d2676a877745e4e4d8b151c093789",
+      "runId": "1785086332941-63dc58e6-b770-4a65-9a04-8a1d65414360-DevAIb-Repo-App",
+      "source": "auto-after-apply"
+    },
     {
       "canonicalHashMode": "bundle-included-content-hashes-v1",
       "generatedAt": "2026-07-26T16:50:50.180Z",
@@ -90,6 +101,14 @@
   ],
   "recentPatches": [
     {
+      "appliedAt": "2026-07-26T17:18:52.762Z",
+      "patchHash": "sha256:2674db500c27c87e87356bee29e8c7bb6d0915d3b1ab10f647de11befa1d9da7",
+      "patchId": "DEVAIB-REPO-APP-PACKAGE-METADATA-006",
+      "patchRecordId": "1785086331376-ee97144d",
+      "postApplyHash": "sha256:b84cbfd8da62d98d2bc6b0321d619208f61cd33a6ceb959da410f26a08b878f4",
+      "prePatchHash": "sha256:1d1769a03173f8c8accdda1fa9b7eee3700d2676a877745e4e4d8b151c093789"
+    },
+    {
       "appliedAt": "2026-07-26T16:50:49.976Z",
       "patchHash": "sha256:ebe717c1bd4b4d35f92b5934a1b2fb9993acf44bf5be667aa8f5bb42bd2c63e5",
       "patchId": "DEVAIB-REPO-APP-README-PRODUCT-OVERVIEW-005",
@@ -131,13 +150,13 @@
     }
   ],
   "totals": {
-    "bundlesGenerated": 6,
-    "canonicalHashTransitions": 5,
-    "patchesApplied": 5,
+    "bundlesGenerated": 7,
+    "canonicalHashTransitions": 6,
+    "patchesApplied": 6,
     "patchesFailed": 0,
     "patchesUndone": 0
   },
   "totalsSince": "2026-07-26T15:36:05.339Z",
-  "updatedAt": "2026-07-26T16:50:51.187Z",
+  "updatedAt": "2026-07-26T17:18:53.461Z",
   "version": 1
 }
