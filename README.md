@@ -18,6 +18,8 @@ Changes are previewed immediately in the running interface, making it easier to 
 
 The distributed output is one JavaScript file. The working interface and behaviour are preserved while the source is organised into understandable modules. No runtime dependency or framework is required.
 
+DevAIb itself is built with plain HTML, CSS, JSON configuration and vanilla JavaScript. It does not use React and does not ask the host application to adopt a framework-shaped suitcase.
+
 ## What it does not do
 
 DevAIb does not guarantee good design, select the perfect palette or possess taste on your behalf. That would be suspicious.
