@@ -1,0 +1,22 @@
+{
+  "id": "cool-slate",
+  "name": "Cool slate",
+  "mode": "light",
+  "category": "balanced",
+  "order": 33,
+  "values": {
+    "primary": "#1f2937",
+    "secondary": "#4b5563",
+    "muted": "#7b8492",
+    "accent": "#64748b",
+    "questionHeader": "#334155",
+    "pageBackground": "#f1f5f9",
+    "panelBackground": "#ffffff",
+    "surfaceBackground": "#f8fafc",
+    "elevatedBackground": "#e7edf3",
+    "controlBackground": "#edf2f7",
+    "inputBackground": "#ffffff",
+    "activeBackground": "#dce4ec",
+    "canvasBackground": "#fbfdff"
+  }
+}

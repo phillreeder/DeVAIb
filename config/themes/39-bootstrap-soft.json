@@ -1,0 +1,22 @@
+{
+  "id": "bootstrap-soft",
+  "name": "Bootstrap soft",
+  "mode": "light",
+  "category": "hard",
+  "order": 39,
+  "values": {
+    "primary": "#212529",
+    "secondary": "#4f5963",
+    "muted": "#79818a",
+    "accent": "#6610f2",
+    "questionHeader": "#3b176f",
+    "pageBackground": "#f7f5fb",
+    "panelBackground": "#ffffff",
+    "surfaceBackground": "#f3f0f8",
+    "elevatedBackground": "#e8e1f1",
+    "controlBackground": "#eee8f5",
+    "inputBackground": "#ffffff",
+    "activeBackground": "#e2d4f7",
+    "canvasBackground": "#fdfcff"
+  }
+}

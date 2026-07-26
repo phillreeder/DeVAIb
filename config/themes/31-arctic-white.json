@@ -1,0 +1,22 @@
+{
+  "id": "arctic-white",
+  "name": "Arctic white",
+  "mode": "light",
+  "category": "balanced",
+  "order": 31,
+  "values": {
+    "primary": "#17212f",
+    "secondary": "#47566a",
+    "muted": "#758294",
+    "accent": "#2b7de9",
+    "questionHeader": "#173b69",
+    "pageBackground": "#f4f7fb",
+    "panelBackground": "#ffffff",
+    "surfaceBackground": "#f8fafc",
+    "elevatedBackground": "#eaf0f7",
+    "controlBackground": "#eef3f8",
+    "inputBackground": "#ffffff",
+    "activeBackground": "#dceaff",
+    "canvasBackground": "#fbfdff"
+  }
+}

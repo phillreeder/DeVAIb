@@ -1,0 +1,22 @@
+{
+  "id": "bootstrap-light",
+  "name": "Bootstrap light",
+  "mode": "light",
+  "category": "hard",
+  "order": 38,
+  "values": {
+    "primary": "#212529",
+    "secondary": "#495057",
+    "muted": "#6c757d",
+    "accent": "#0d6efd",
+    "questionHeader": "#212529",
+    "pageBackground": "#f8f9fa",
+    "panelBackground": "#ffffff",
+    "surfaceBackground": "#f1f3f5",
+    "elevatedBackground": "#e9ecef",
+    "controlBackground": "#dee2e6",
+    "inputBackground": "#ffffff",
+    "activeBackground": "#cfe2ff",
+    "canvasBackground": "#ffffff"
+  }
+}

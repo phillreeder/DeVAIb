@@ -1,0 +1,22 @@
+{
+  "id": "nord-snow",
+  "name": "Nord snow",
+  "mode": "light",
+  "category": "balanced",
+  "order": 35,
+  "values": {
+    "primary": "#2e3440",
+    "secondary": "#4c566a",
+    "muted": "#7b8496",
+    "accent": "#5e81ac",
+    "questionHeader": "#3b4f6b",
+    "pageBackground": "#eceff4",
+    "panelBackground": "#ffffff",
+    "surfaceBackground": "#f5f7fa",
+    "elevatedBackground": "#e5e9f0",
+    "controlBackground": "#e9edf3",
+    "inputBackground": "#ffffff",
+    "activeBackground": "#d8e4f2",
+    "canvasBackground": "#fafbfc"
+  }
+}

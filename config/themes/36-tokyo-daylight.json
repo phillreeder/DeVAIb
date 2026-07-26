@@ -1,0 +1,22 @@
+{
+  "id": "tokyo-daylight",
+  "name": "Tokyo daylight",
+  "mode": "light",
+  "category": "balanced",
+  "order": 36,
+  "values": {
+    "primary": "#343b58",
+    "secondary": "#565f89",
+    "muted": "#8990ad",
+    "accent": "#34548a",
+    "questionHeader": "#27345a",
+    "pageBackground": "#e1e2e7",
+    "panelBackground": "#f7f7f9",
+    "surfaceBackground": "#ececf0",
+    "elevatedBackground": "#d8d9df",
+    "controlBackground": "#e2e3e8",
+    "inputBackground": "#fafafa",
+    "activeBackground": "#cbd8ee",
+    "canvasBackground": "#f4f4f6"
+  }
+}

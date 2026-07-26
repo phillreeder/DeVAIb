@@ -1,0 +1,22 @@
+{
+  "id": "warm-ivory",
+  "name": "Warm ivory",
+  "mode": "light",
+  "category": "balanced",
+  "order": 32,
+  "values": {
+    "primary": "#302b24",
+    "secondary": "#62594f",
+    "muted": "#8a8177",
+    "accent": "#b97832",
+    "questionHeader": "#5b3a18",
+    "pageBackground": "#f7f3eb",
+    "panelBackground": "#fffdf9",
+    "surfaceBackground": "#faf7f1",
+    "elevatedBackground": "#eee7db",
+    "controlBackground": "#f2ece2",
+    "inputBackground": "#fffdf9",
+    "activeBackground": "#f1dfc8",
+    "canvasBackground": "#fffdf9"
+  }
+}

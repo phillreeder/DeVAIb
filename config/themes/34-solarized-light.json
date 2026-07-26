@@ -1,0 +1,22 @@
+{
+  "id": "solarized-light",
+  "name": "Solarized light",
+  "mode": "light",
+  "category": "balanced",
+  "order": 34,
+  "values": {
+    "primary": "#586e75",
+    "secondary": "#657b83",
+    "muted": "#93a1a1",
+    "accent": "#268bd2",
+    "questionHeader": "#073642",
+    "pageBackground": "#fdf6e3",
+    "panelBackground": "#fffaf0",
+    "surfaceBackground": "#fbf3df",
+    "elevatedBackground": "#eee8d5",
+    "controlBackground": "#f3ecd8",
+    "inputBackground": "#fffaf0",
+    "activeBackground": "#dbeaf1",
+    "canvasBackground": "#fffaf0"
+  }
+}

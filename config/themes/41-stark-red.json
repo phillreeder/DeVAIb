@@ -1,0 +1,22 @@
+{
+  "id": "stark-red",
+  "name": "Stark red",
+  "mode": "light",
+  "category": "stark",
+  "order": 41,
+  "values": {
+    "primary": "#252525",
+    "secondary": "#555555",
+    "muted": "#808080",
+    "accent": "#d90429",
+    "questionHeader": "#4b121b",
+    "pageBackground": "#f5f5f5",
+    "panelBackground": "#ffffff",
+    "surfaceBackground": "#f8f8f8",
+    "elevatedBackground": "#ededed",
+    "controlBackground": "#f0f0f0",
+    "inputBackground": "#ffffff",
+    "activeBackground": "#ffd7df",
+    "canvasBackground": "#fbfbfb"
+  }
+}
